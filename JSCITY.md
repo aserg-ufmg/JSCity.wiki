@@ -7,9 +7,9 @@ The Number Of Lines of Source (LOC) represents the height of the buildings/funct
 
 ### Examples###
 
-See and navigate by a list of cities for popular JavaScript software. "Adjustments, including new cities"
- 
-### Small Cities (load in seconds; use mouse scroll to zoom in/out)
+See and navigate by a list of cities for popular JavaScript software.
+"Adjustments, including new cities"
+ ### Small Cities (load in seconds; use mouse scroll to zoom in/out)
 
 <table>
 	<tr valign="top">
