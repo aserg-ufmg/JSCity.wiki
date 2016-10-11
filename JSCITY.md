@@ -45,7 +45,7 @@ See and navigate by a list of cities for popular JavaScript software.
 
 <table>
 	<tr valign="top">	
-		<td width="25%" align="center">algorithmsjs<br><a href=http://aserg-ufmg.github.io/JSCity/index.html?id=3 target="_blank"><img width="250"  src=https://raw.githubusercontent.com/aserg-ufmg/JSCity/gh-pages/cities/algorithmsjs.png></a></td>	
+		<td width="25%" align="center">algorithmsjs<br><a href=http://aserg-ufmg.github.io/JSCity/?id=3 target="_blank"><img width="250"  src=https://raw.githubusercontent.com/aserg-ufmg/JSCity/gh-pages/cities/algorithmsjs.png></a></td>	
 		<td width="25%" align="center">bootstrap<br><a href=http://aserg-ufmg.github.io/JSCity/index.html?id=6 target="_blank"><img width="250"  src=https://raw.githubusercontent.com/aserg-ufmg/JSCity/gh-pages/cities/bootstrap.png></a></td>	
 	</tr>
 	<tr valign="top">
