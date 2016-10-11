@@ -74,7 +74,7 @@ See and navigate by a list of cities for popular JavaScript software.
 	
 	<tr valign="top">
 		<td width="25%" align="center">crafty<br><a href=http://aserg-ufmg.github.io/JSCity/?id=11 target="_blank"><img width="250"  src=https://raw.githubusercontent.com/aserg-ufmg/JSCity/gh-pages/cities/crafty.png></a></td>	
-		<td width="25%" align="center">EaselJs<br><a href=http://aserg-ufmg.github.io/JSCity/l?id=15 target="_blank"><img width="250"  src=https://raw.githubusercontent.com/aserg-ufmg/JSCity/gh-pages/cities/easelJs.png></a></td>	
+		<td width="25%" align="center">EaselJs<br><a href=http://aserg-ufmg.github.io/JSCity/?id=15 target="_blank"><img width="250"  src=https://raw.githubusercontent.com/aserg-ufmg/JSCity/gh-pages/cities/easelJs.png></a></td>	
 	</tr>
 	
 	<tr valign="top">
