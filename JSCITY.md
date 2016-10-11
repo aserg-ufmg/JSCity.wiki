@@ -18,12 +18,6 @@ See and navigate by a list of cities for popular JavaScript software.
 		<td width="25%" align="center">backbone<br><a href=http://aserg-ufmg.github.io/JSCity/?id=5 target="_blank"><img width="250"  src=https://raw.githubusercontent.com/aserg-ufmg/JSCity/gh-pages/cities/backbone.png></a></td>	
 		<td width="25%" align="center">dexter<br><a href=http://aserg-ufmg.github.io/JSCity/?id=13 target="_blank"><img width="250"  src=https://raw.githubusercontent.com/aserg-ufmg/JSCity/gh-pages/cities/dexter.png></a></td>
 	</tr>
-	
-	<tr valign="top">
-<td width="25%" align="center">dust<br><a href=http://aserg-ufmg.github.io/JSCity/?id=14 target="_blank"><img width="250"  src=https://raw.githubusercontent.com/aserg-ufmg/JSCity/gh-pages/cities/dust.png></a></td>
-	
- <td width="25%" align="center">cappuccino<br><a href=http://aserg-ufmg.github.io/JSCity/?id=8 target="_blank"><img width="250"  src=https:// raw.githubusercontent.com/aserg-ufmg/JSCity/gh-pages/cities/cappuccino.png></a></td>	
-	</tr>
 		
 	<tr valign="top">
 	<td width="25%" align="center">move<br><a href=http://aserg-ufmg.github.io/JSCity/?id=39 target="_blank"><img width="250"  src=https://raw.githubusercontent.com/aserg-ufmg/JSCity/gh-pages/cities/move.png></a></td>
@@ -53,6 +47,11 @@ See and navigate by a list of cities for popular JavaScript software.
 	<tr valign="top">
 		<td width="25%" align="center">reveal<br><a href=http://aserg-ufmg.github.io/JSCity/?id=49 target="_blank"><img width="250"  src=https://raw.githubusercontent.com/aserg-ufmg/JSCity/gh-pages/cities/reveal.png></a></td>	
 		<td width="25%" align="center">slick<br><a href=http://aserg-ufmg.github.io/JSCity/?id=53 target="_blank"><img width="250"  src=https://raw.githubusercontent.com/aserg-ufmg/JSCity/gh-pages/cities/slick.png></a></td>	
+	</tr>
+<tr valign="top">
+<td width="25%" align="center">dust<br><a href=http://aserg-ufmg.github.io/JSCity/?id=14 target="_blank"><img width="250"  src=https://raw.githubusercontent.com/aserg-ufmg/JSCity/gh-pages/cities/dust.png></a></td>
+	
+ <td width="25%" align="center">cappuccino<br><a href=http://aserg-ufmg.github.io/JSCity/?id=8 target="_blank"><img width="250"  src=https:// raw.githubusercontent.com/aserg-ufmg/JSCity/gh-pages/cities/cappuccino.png></a></td>	
 	</tr>
 </table>
 
