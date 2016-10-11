@@ -17,7 +17,7 @@ See and navigate by a list of cities for popular JavaScript software.
 <table>
 	<tr valign="top">
 		<td width="25%" align="center">backbone<br><a href=http://aserg-ufmg.github.io/JSCity/?id=5 target="_blank"><img width="250"  src=https://raw.githubusercontent.com/aserg-ufmg/JSCity/gh-pages/cities/backbone.png></a></td>	
-		<td width="25%" align="center">chartjs<br><a href=http://aserg-ufmg.github.io/JSCity/?id=8 target="_blank"><img width="250"  src=https://raw.githubusercontent.com/aserg-ufmg/JSCity/gh-pages/cities/chart.png></a></td>	
+		<td width="25%" align="center">cappuccino<br><a href=http://aserg-ufmg.github.io/JSCity/?id=8 target="_blank"><img width="250"  src=https://raw.githubusercontent.com/aserg-ufmg/JSCity/gh-pages/cities/cappuccino.png></a></td>	
 	</tr>
 	<tr valign="top">
 		<td width="25%" align="center">clumsybird<br><a href=http://aserg-ufmg.github.io/JSCity/index.html?id=9 target="_blank"><img width="250"  src=https://raw.githubusercontent.com/aserg-ufmg/JSCity/gh-pages/cities/clumsybird.png></a></td>	
