@@ -129,7 +129,7 @@ See and navigate by a list of cities for popular JavaScript software.
 	</tr>
 	
 	<tr valign="top">
-		<td width="25%" align="center">riot<br><a href=http://aserg-ufmg.github.io/JSCity/?id=54 target="_blank"><img width="250"  src=https://raw.githubusercontent.com/aserg-ufmg/JSCity/gh-pages/cities/riot.png></a></td>	
+		<td width="25%" align="center">riot<br><a href=http://aserg-ufmg.github.io/JSCity/?id=50 target="_blank"><img width="250"  src=https://raw.githubusercontent.com/aserg-ufmg/JSCity/gh-pages/cities/riot.png></a></td>	
 		<td width="25%" align="center">snap<br><a href=http://aserg-ufmg.github.io/JSCity/?id=54 target="_blank"><img width="250"  src=https://raw.githubusercontent.com/aserg-ufmg/JSCity/gh-pages/cities/snap.png></a></td>	
 	</tr>
 	
