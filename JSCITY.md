@@ -78,7 +78,7 @@ See and navigate by a list of cities for popular JavaScript software.
 	
 	<tr valign="top">
 		<td width="25%" align="center">ghost<br><a href=http://aserg-ufmg.github.io/JSCity/?id=19 target="_blank"><img width="250"  src=https://raw.githubusercontent.com/aserg-ufmg/JSCity/gh-pages/cities/ghost.png></a></td>	
-		<td width="25%" align="center">grunt<br><a href=http://aserg-ufmg.github.io/JSCity/l?id=20 target="_blank"><img width="250"  src=https://raw.githubusercontent.com/aserg-ufmg/JSCity/gh-pages/cities/grunt.png></a></td>	
+		<td width="25%" align="center">grunt<br><a href=http://aserg-ufmg.github.io/JSCity/?id=20 target="_blank"><img width="250"  src=https://raw.githubusercontent.com/aserg-ufmg/JSCity/gh-pages/cities/grunt.png></a></td>	
 	</tr>
 	<tr valign="top">
 		<td width="25%" align="center">intern<br><a href=http://aserg-ufmg.github.io/JSCity/?id=24 target="_blank"><img width="250"  src=https://raw.githubusercontent.com/aserg-ufmg/JSCity/gh-pages/cities/intern.png></a></td>	
