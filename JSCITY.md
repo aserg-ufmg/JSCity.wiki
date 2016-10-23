@@ -15,13 +15,17 @@ See and navigate by a list of cities for popular JavaScript software.
 
 <table>
 
-<tr valign="top">		
-<td width="25%" align="center">dexter<br><a href=http://aserg-ufmg.github.io/JSCity/?id=13 target="_blank"><img width="250"  src=https://raw.githubusercontent.com/aserg-ufmg/JSCity/gh-pages/cities/dexter.png></a></td>
-<td width="25%" align="center">move<br><a href=http://aserg-ufmg.github.io/JSCity/?id=39 target="_blank"><img width="250"  src=https://raw.githubusercontent.com/aserg-ufmg/JSCity/gh-pages/cities/move.png></a></td>
-</tr>	
+	
 <tr valign="top">
-<td width="25%" align="center">cappuccino<br><a href=http://aserg-ufmg.github.io/JSCity/?id=8 target="_blank"><img width="250"  src=https://raw.githubusercontent.com/aserg-ufmg/JSCity/gh-pages/cities/cappuccino.png></a></td>	
-<td width="25%" align="center">mootools<br><a href=http://aserg-ufmg.github.io/JSCity/?id=38 target="_blank"><img width="250"  src=https://raw.githubusercontent.com/aserg-ufmg/JSCity/gh-pages/cities/mootools.png></a></td>
+<td width="25%" align="center">cappuccino<br><a href=http://aserg-ufmg.github.io/JSCity/?id=8 target="_blank">
+  <img width="250"  src=https://raw.githubusercontent.com/aserg-ufmg/JSCity/gh-pages/cities/cappuccino.png></a></td>	
+  <td width="25%" align="center">mootools<br><a href=http://aserg-ufmg.github.io/JSCity/?id=38 target="_blank">
+  <img width="250"  src=https://raw.githubusercontent.com/aserg-ufmg/JSCity/gh-pages/cities/mootools.png></a></td>
+</tr>
+<tr valign="top">		
+	<td width="25%" align="center">dexter<br><a href=http://aserg-ufmg.github.io/JSCity/?id=13 target="_blank">
+	<img width="250"  src=https://raw.githubusercontent.com/aserg-ufmg/JSCity/gh-pages/cities/dexter.png></a></td>
+	<td width="25%" align="center">move<br><a href=http://aserg-ufmg.github.io/JSCity/?id=39 target="_blank"><img width="250"  src=https://raw.githubusercontent.com/aserg-ufmg/JSCity/gh-pages/cities/move.png></a></td>
 </tr>
 	
      <tr valign="top">
@@ -48,10 +52,6 @@ See and navigate by a list of cities for popular JavaScript software.
 		<td width="25%" align="center">reveal<br><a href=http://aserg-ufmg.github.io/JSCity/?id=49 target="_blank"><img width="250"  src=https://raw.githubusercontent.com/aserg-ufmg/JSCity/gh-pages/cities/reveal.png></a></td>	
 		<td width="25%" align="center">slick<br><a href=http://aserg-ufmg.github.io/JSCity/?id=53 target="_blank"><img width="250"  src=https://raw.githubusercontent.com/aserg-ufmg/JSCity/gh-pages/cities/slick.png></a></td>	
 	</tr>
-<tr valign="top">
-<td width="25%" align="center">dust<br><a href=http://aserg-ufmg.github.io/JSCity/?id=14 target="_blank"><img width="250"  src=https://raw.githubusercontent.com/aserg-ufmg/JSCity/gh-pages/cities/dust.png></a></td>
-	
-<td width="25%" align="center">backbone<br><a href=http://aserg-ufmg.github.io/JSCity/?id=5 target="_blank"><img width="250"  src=https://raw.githubusercontent.com/aserg-ufmg/JSCity/gh-pages/cities/backbone.png></a></td>	
 
 </table>
 
@@ -59,21 +59,31 @@ See and navigate by a list of cities for popular JavaScript software.
 
 <table>
 	<tr valign="top">	
-		<td width="25%" align="center">algorithmsjs<br><a href=http://aserg-ufmg.github.io/JSCity/?id=4 target="_blank"><img width="250"  src=https://raw.githubusercontent.com/aserg-ufmg/JSCity/gh-pages/cities/algorithmsjs.png></a></td>	
-		<td width="25%" align="center">bootstrap<br><a href=http://aserg-ufmg.github.io/JSCity/?id=6 target="_blank"><img width="250"  src=https://raw.githubusercontent.com/aserg-ufmg/JSCity/gh-pages/cities/bootstrap.png></a></td>	
+		<td width="25%" align="center">algorithmsjs<br><a href=http://aserg-ufmg.github.io/JSCity/?id=4 target="_blank"><img width="250"  src=https://raw.githubusercontent.com/aserg-ufmg/JSCity/gh-pages/cities/algorithmsjs.png></a></td>
+	<td width="25%" align="center">angular<br><a href=http://aserg-ufmg.github.io/JSCity/?id=62 target="_blank"> 
+	<img width="250"  src=https://raw.githubusercontent.com/aserg-ufmg/JSCity/gh-pages/cities/angular.png></a></td>			
+		
 	</tr>
 	<tr valign="top">
 		<td width="25%" align="center">bower<br><a href=http://aserg-ufmg.github.io/JSCity/?id=7 target="_blank"><img width="250"  src=https://raw.githubusercontent.com/aserg-ufmg/JSCity/gh-pages/cities/bower.png></a></td>	
-		<td width="25%" align="center">chart<br><a href=http://aserg-ufmg.github.io/JSCity/?id=9 target="_blank"><img width="250"  src=https://raw.githubusercontent.com/aserg-ufmg/JSCity/gh-pages/cities/chart.png></a></td>	
-	</tr>
+		<td width="25%" align="center">bootstrap<br><a href=http://aserg-ufmg.github.io/JSCity/?id=6 target="_blank">
+		<img width="250"  src=https://raw.githubusercontent.com/aserg-ufmg/JSCity/gh-pages/cities/bootstrap.png></a></td>	
+		
 	<tr valign="top">
 		<td width="25%" align="center">express<br><a href=http://aserg-ufmg.github.io/JSCity/?id=17 target="_blank"><img width="250"  src=https://raw.githubusercontent.com/aserg-ufmg/JSCity/gh-pages/cities/express.png></a></td>	
 		<td width="25%" align="center">florajs<br><a href=http://aserg-ufmg.github.io/JSCity/?id=18 target="_blank"><img width="250"  src=https://raw.githubusercontent.com/aserg-ufmg/JSCity/gh-pages/cities/florajs.png></a></td>	
 	</tr>
 	
 	<tr valign="top">
-		<td width="25%" align="center">crafty<br><a href=http://aserg-ufmg.github.io/JSCity/?id=11 target="_blank"><img width="250"  src=https://raw.githubusercontent.com/aserg-ufmg/JSCity/gh-pages/cities/crafty.png></a></td>	
-		<td width="25%" align="center">EaselJs<br><a href=http://aserg-ufmg.github.io/JSCity/?id=15 target="_blank"><img width="250"  src=https://raw.githubusercontent.com/aserg-ufmg/JSCity/gh-pages/cities/easelJs.png></a></td>	
+		<td width="25%" align="center">crafty<br><a href=http://aserg-ufmg.github.io/JSCity/?id=11 target="_blank"><img width="250"  src=https://raw.githubusercontent.com/aserg-ufmg/JSCity/gh-pages/cities/crafty.png></a></td>
+<td width="25%" align="center">chart<br><a href=http://aserg-ufmg.github.io/JSCity/?id=9 target="_blank"><img width="250"  src=https://raw.githubusercontent.com/aserg-ufmg/JSCity/gh-pages/cities/chart.png></a></td>	
+	</tr>		
+			
+	<tr valign="top">
+	<td width="25%" align="center">dust<br><a href=http://aserg-ufmg.github.io/JSCity/?id=14 target="_blank">
+	<img width="250"  src=https://raw.githubusercontent.com/aserg-ufmg/JSCity/gh-pages/cities/dust.png></a></td>
+	<td width="25%" align="center">backbone<br><a href=http://aserg-ufmg.github.io/JSCity/?id=5 target="_blank">
+	<img width="250"  src=https://raw.githubusercontent.com/aserg-ufmg/JSCity/gh-pages/cities/backbone.png></a></td>	
 	</tr>
 	
 	<tr valign="top">
@@ -119,7 +129,9 @@ See and navigate by a list of cities for popular JavaScript software.
 		<td width="25%" align="center">paper<br><a href=http://aserg-ufmg.github.io/JSCity/?id=63 target="_blank"><img width="250"  src=https://raw.githubusercontent.com/aserg-ufmg/JSCity/gh-pages/cities/paper.png></a></td>	
 	</tr>
 	<tr valign="top">
-		<td width="25%" align="center">angular<br><a href=http://aserg-ufmg.github.io/JSCity/?id=62 target="_blank"><img width="250"  src=https://raw.githubusercontent.com/aserg-ufmg/JSCity/gh-pages/cities/angular.png></a></td>	
+		<td width="25%" align="center">EaselJs<br><a href=http://aserg-ufmg.github.io/JSCity/?id=15 target="_blank">
+		<img width="250"  src=https://raw.githubusercontent.com/aserg-ufmg/JSCity/gh-pages/cities/easelJs.png></a></td>	
+	
 		<td width="25%" align="center">karma<br><a href=http://aserg-ufmg.github.io/JSCity/?id=32 target="_blank"><img width="250"  src=https://raw.githubusercontent.com/aserg-ufmg/JSCity/gh-pages/cities/karma.png></a></td>	
 	</tr>
 	
