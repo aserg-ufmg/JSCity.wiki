@@ -5,7 +5,7 @@ JSCity represents a JavaScript program as a _city_; folders are _districts_ and 
 
 The Number Of Lines of Source (LOC) represents the height of the buildings/functions; the Number Of Variables (NOV) in a function correlates to the building's base size. Blue buildings denote named functions; green buildings are anonymous functions.
 
-### Examples  (In settings, including new cities) ###
+### Examples  (In settings,including new cities) ###
 
 See and navigate by a list of cities for popular JavaScript software.
 
@@ -15,7 +15,6 @@ See and navigate by a list of cities for popular JavaScript software.
 
 <table>
 
-	
 <tr valign="top">
   <td width="25%" align="center">cappuccino<br><a href=http://aserg-ufmg.github.io/JSCity/?id=8 target="_blank">
   <img width="250"  src=https://raw.githubusercontent.com/aserg-ufmg/JSCity/gh-pages/cities/cappuccino.png></a></td>
@@ -37,7 +36,7 @@ See and navigate by a list of cities for popular JavaScript software.
 	
   <tr valign="top">
 	<td width="25%" align="center">mootools<br><a href=http://aserg-ufmg.github.io/JSCity/?id=38 target="_blank">
-    <img width="250"  src=https://raw.githubusercontent.com/aserg-ufmg/JSCity/gh-pages/cities/mootools.png></a></td>
+       <img width="250"  src=https://raw.githubusercontent.com/aserg-ufmg/JSCity/gh-pages/cities/mootools.png></a></td>
 	<td width="25%" align="center">tween<br><a href=http://aserg-ufmg.github.io/JSCity/?id=58 target="_blank">
 	<img width="250"  src=https://raw.githubusercontent.com/aserg-ufmg/JSCity/gh-pages/cities/tween.png></a></td>
   </tr>
@@ -192,19 +191,16 @@ See and navigate by a list of cities for popular JavaScript software.
 		<td width="25%" align="center">snap<br><a href=http://aserg-ufmg.github.io/JSCity/?id=54 target="_blank">
 		<img width="250"  src=https://raw.githubusercontent.com/aserg-ufmg/JSCity/gh-pages/cities/snap.png></a></td>	
 	</tr>
-	
   <tr valign="top">
 	<td width="25%" align="center">clumsybird<br><a href=http://aserg-ufmg.github.io/JSCity/?id=10 target="_blank">
 	<img width="250"  src=https://raw.githubusercontent.com/aserg-ufmg/JSCity/gh-pages/cities/clumsybird.png></a></td>	
 	<td width="25%" align="center">underscore<br><a href=http://aserg-ufmg.github.io/JSCity/?id=59 target="_blank">
 	<img width="250"  src=https://raw.githubusercontent.com/aserg-ufmg/JSCity/gh-pages/cities/underscore.png></a></td>	
   </tr>
-
-	<tr valign="top">
+<tr valign="top">
 		<td width="25%" align="center">velocity <br><a href=http://aserg-ufmg.github.io/JSCity/?id=60 target="_blank"> 
 		<img width="250"  src=https://raw.githubusercontent.com/aserg-ufmg/JSCity/gh-pages/cities/velocity.png></a></td>	
 		<td width="25%" align="center">zepto<br><a href=http://aserg-ufmg.github.io/JSCity/?id=61 target="_blank">
 		<img width="250"  src=https://raw.githubusercontent.com/aserg-ufmg/JSCity/gh-pages/cities/zepto.png></a></td>	
     </tr>
-	
 </table>
