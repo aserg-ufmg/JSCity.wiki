@@ -138,7 +138,7 @@ See and navigate by a list of cities for popular JavaScript software.
    <tr valign="top">
 	<td width="25%" align="center">jquery<br><a href=http://aserg-ufmg.github.io/JSCity/?id=29 target="_blank">
 	<img width="250"  src=https://raw.githubusercontent.com/aserg-ufmg/JSCity/gh-pages/cities/jquery.png></a></td>	
-	<td width="25%" align="center">jqueryfileupload<br><a href=http://aserg-ufmg.github.io/JSCity/?id=30 target="_blank">     <img width="250"  src=https://raw.githubusercontent.com/aserg-ufmg/JSCity/gh-pages/cities/jqueryfileupload.p></a>    </td>	
+	<td width="25%" align="center">jqueryfileupload<br><a href=http://aserg-ufmg.github.io/JSCity/?id=30 target="_blank">     <img width="250"  src=https://raw.githubusercontent.com/aserg-ufmg/JSCity/gh-pages/cities/jqueryfileupload.png></a>    </td>	
 	</tr>
 	
 	<tr valign="top">
