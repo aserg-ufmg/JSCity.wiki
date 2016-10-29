@@ -198,6 +198,13 @@ See and navigate by a list of cities for popular JavaScript software.
 	<img width="250"  src=https://raw.githubusercontent.com/aserg-ufmg/JSCity/gh-pages/cities/underscore.png></a></td>	
   </tr>
 <tr valign="top">
+		<td width="25%" align="center">mocha <br><a href=http://aserg-ufmg.github.io/JSCity/?id=71 target="_blank"> 
+		<img width="250"  src=https://raw.githubusercontent.com/aserg-ufmg/JSCity/gh-pages/cities/mocha.png></a></td>	
+		<td width="25%" align="center">textillate<br><a href=http://aserg-ufmg.github.io/JSCity/?id=70 target="_blank">
+		<img width="250"  src=https://raw.githubusercontent.com/aserg-ufmg/JSCity/gh-pages/cities/textillate.png></a></td>	
+</tr>
+
+<tr valign="top">
 		<td width="25%" align="center">velocity <br><a href=http://aserg-ufmg.github.io/JSCity/?id=60 target="_blank"> 
 		<img width="250"  src=https://raw.githubusercontent.com/aserg-ufmg/JSCity/gh-pages/cities/velocity.png></a></td>	
 		<td width="25%" align="center">zepto<br><a href=http://aserg-ufmg.github.io/JSCity/?id=61 target="_blank">
