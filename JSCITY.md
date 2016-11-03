@@ -18,7 +18,7 @@ See and navigate by a list of cities for popular JavaScript software.
 <tr valign="top">
   <td width="25%" align="center">cappuccino [new]<br><a href=http://aserg-ufmg.github.io/JSCity/?id=8 target="_blank">
   <img width="250"  src=https://raw.githubusercontent.com/aserg-ufmg/JSCity/gh-pages/cities/cappuccino.png></a></td>
-  <td width="25%" align="center">ember<br><a href=http://aserg-ufmg.github.io/JSCity/?id=16 target="_blank"><img width="250"  src=https://raw.githubusercontent.com/aserg-ufmg/JSCity/gh-pages/cities/ember.png></a></td>  
+  <td width="25%" align="center">ember [new]<br><a href=http://aserg-ufmg.github.io/JSCity/?id=16 target="_blank"><img width="250"  src=https://raw.githubusercontent.com/aserg-ufmg/JSCity/gh-pages/cities/ember.png></a></td>  
 </tr>
 
 <tr valign="top">		
@@ -93,7 +93,7 @@ See and navigate by a list of cities for popular JavaScript software.
 	</tr>
 	
 	<tr valign="top">
-	   <td width="25%" align="center">crafty<br><a href=http://aserg-ufmg.github.io/JSCity/?id=11 target="_blank">
+	   <td width="25%" align="center">crafty [new]<br><a href=http://aserg-ufmg.github.io/JSCity/?id=11 target="_blank">
 	   <img width="250"  src=https://raw.githubusercontent.com/aserg-ufmg/JSCity/gh-pages/cities/crafty.png></a></td>
        <td width="25%" align="center">chart<br><a href=http://aserg-ufmg.github.io/JSCity/?id=9 target="_blank">
        <img width="250"  src=https://raw.githubusercontent.com/aserg-ufmg/JSCity/gh-pages/cities/chart.png></a></td>	
