@@ -79,7 +79,7 @@ See and navigate by a list of cities for popular JavaScript software.
 	</tr>
 	
 	<tr valign="top">
-		<td width="25%" align="center">bower [new]<br><a href=http://aserg-ufmg.github.io/JSCity/?id=7 target="_blank">
+		<td width="25%" align="center">bower <br><a href=http://aserg-ufmg.github.io/JSCity/?id=7 target="_blank">
 		<img width="250"  src=https://raw.githubusercontent.com/aserg-ufmg/JSCity/gh-pages/cities/bower.png></a></td>	
 		<td width="25%" align="center">bootstrap<br><a href=http://aserg-ufmg.github.io/JSCity/?id=6 target="_blank">
 		<img width="250"  src=https://raw.githubusercontent.com/aserg-ufmg/JSCity/gh-pages/cities/bootstrap.png></a></td>	
