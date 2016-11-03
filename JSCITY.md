@@ -79,7 +79,7 @@ See and navigate by a list of cities for popular JavaScript software.
 	</tr>
 	
 	<tr valign="top">
-		<td width="25%" align="center">bower[new]<br><a href=http://aserg-ufmg.github.io/JSCity/?id=7 target="_blank">
+		<td width="25%" align="center">bower [new]<br><a href=http://aserg-ufmg.github.io/JSCity/?id=7 target="_blank">
 		<img width="250"  src=https://raw.githubusercontent.com/aserg-ufmg/JSCity/gh-pages/cities/bower.png></a></td>	
 		<td width="25%" align="center">bootstrap<br><a href=http://aserg-ufmg.github.io/JSCity/?id=6 target="_blank">
 		<img width="250"  src=https://raw.githubusercontent.com/aserg-ufmg/JSCity/gh-pages/cities/bootstrap.png></a></td>	
@@ -102,7 +102,7 @@ See and navigate by a list of cities for popular JavaScript software.
 	<tr valign="top">
 	   <td width="25%" align="center">dust [new] <br><a href=http://aserg-ufmg.github.io/JSCity/?id=14 target="_blank">
 	   <img width="250"  src=https://raw.githubusercontent.com/aserg-ufmg/JSCity/gh-pages/cities/dust.png></a></td>
-	   <td width="25%" align="center">backbone<br><a href=http://aserg-ufmg.github.io/JSCity/?id=5 target="_blank">
+	   <td width="25%" align="center">backbone [new]<br><a href=http://aserg-ufmg.github.io/JSCity/?id=5 target="_blank">
 	   <img width="250"  src=https://raw.githubusercontent.com/aserg-ufmg/JSCity/gh-pages/cities/backbone.png></a></td>	
 	</tr>
 	
@@ -176,7 +176,7 @@ See and navigate by a list of cities for popular JavaScript software.
 	<tr valign="top">
 		<td width="25%" align="center">EaselJs [new]<br><a href=http://aserg-ufmg.github.io/JSCity/?id=15 target="_blank">
 		<img width="250"  src=https://raw.githubusercontent.com/aserg-ufmg/JSCity/gh-pages/cities/easelJs.png></a></td>	
-		<td width="25%" align="center">karma<br><a href=http://aserg-ufmg.github.io/JSCity/?id=32 target="_blank"> 
+		<td width="25%" align="center">karma [new]<br><a href=http://aserg-ufmg.github.io/JSCity/?id=32 target="_blank"> 
 		<img width="250"  src=https://raw.githubusercontent.com/aserg-ufmg/JSCity/gh-pages/cities/karma.png></a></td>	
 	</tr>
 	
