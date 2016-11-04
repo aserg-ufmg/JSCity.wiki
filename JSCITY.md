@@ -191,6 +191,16 @@ See and navigate by a list of cities for popular JavaScript software.
 		<td width="25%" align="center">snap [new] <br><a href=http://aserg-ufmg.github.io/JSCity/?id=54 target="_blank">
 		<img width="250"  src=https://raw.githubusercontent.com/aserg-ufmg/JSCity/gh-pages/cities/snap.png></a></td>	
 	</tr>
+
+<tr valign="top">
+		<td width="25%" align="center">knockout [new]<br><a href=http://aserg-ufmg.github.io/JSCity/?id=72target="_blank">
+		<img width="250"  src=https://raw.githubusercontent.com/aserg-ufmg/JSCity/gh-pages/cities/knockout.png></a></td>	
+		<td width="25%" align="center">rot[new] <br><a href=http://aserg-ufmg.github.io/JSCity/?id=73target="_blank">
+		<img width="250"  src=https://raw.githubusercontent.com/aserg-ufmg/JSCity/gh-pages/cities/rot.png></a></td>	
+	</tr>
+
+
+
   <tr valign="top">
 	<td width="25%" align="center">clumsybird<br><a href=http://aserg-ufmg.github.io/JSCity/?id=10 target="_blank">
 	<img width="250"  src=https://raw.githubusercontent.com/aserg-ufmg/JSCity/gh-pages/cities/clumsybird.png></a></td>	
