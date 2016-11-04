@@ -195,7 +195,7 @@ See and navigate by a list of cities for popular JavaScript software.
 <tr valign="top">
 		<td width="25%" align="center">knockout [new]<br><a href=http://aserg-ufmg.github.io/JSCity/?id=72target="_blank">
 		<img width="250"  src=https://raw.githubusercontent.com/aserg-ufmg/JSCity/gh-pages/cities/knockout.png></a></td>	
-		<td width="25%" align="center">rot[new] <br><a href=http://aserg-ufmg.github.io/JSCity/?id=73target="_blank">
+		<td width="25%" align="center">rot [new] <br><a href=http://aserg-ufmg.github.io/JSCity/?id=73target="_blank">
 		<img width="250"  src=https://raw.githubusercontent.com/aserg-ufmg/JSCity/gh-pages/cities/rot.png></a></td>	
 	</tr>
 
