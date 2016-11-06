@@ -13,7 +13,7 @@ JSCity source code is publicly available [here](https://github.com/aserg-ufmg/JS
 
 ### Examples  ###
 
-See and navigate by a list of cities for popular JavaScript software (just click in the images to start the visualization).
+See and navigate by a list of cities for 60 popular JavaScript software (just click in the images to start the visualization).
 
 
 ### Small Cities (load in seconds; use mouse scroll to zoom in/out)
