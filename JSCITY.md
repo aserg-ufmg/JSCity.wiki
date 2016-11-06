@@ -1,9 +1,6 @@
 **(updated version, with 20 new systems)**
 
-JSCity is an implementation of the [Code City](http://www.inf.usi.ch/phd/wettel/codecity.html) metaphor for visualizing source code. We adapted and implemented this metaphor for JavaScript, using the 
-[three.js](http://threejs.org/) 3D library.
-
-JSCity represents a JavaScript program as a _city_, as follows:
+JSCity is an implementation of the [Code City](http://www.inf.usi.ch/phd/wettel/codecity.html) metaphor for visualizing source code. JSCity represents a JavaScript program as a _city_, as follows:
 
 * Folders are _districts_ and files are _sub-districts_
 * Functions are _buildings_; inner functions are represented as buildings on the top of their nested function/building. 
