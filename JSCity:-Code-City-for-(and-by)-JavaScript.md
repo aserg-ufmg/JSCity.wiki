@@ -81,7 +81,7 @@ See and navigate by a list of cities for 60 popular JavaScript software (just cl
 	<tr valign="top">	
 	   <td width="25%" align="center">algorithmsjs<br><a href=http://aserg-ufmg.github.io/JSCity/?id=4 target="_blank">
 	   <img width="250"  src=https://raw.githubusercontent.com/aserg-ufmg/JSCity/gh-pages/cities/algorithmsjs.png></a></td>
-	   <td width="25%" align="center">angular<br><a href=http://aserg-ufmg.github.io/JSCity/?id=62 target="_blank"> 
+	   <td width="25%" align="center">angularjs<br><a href=http://aserg-ufmg.github.io/JSCity/?id=62 target="_blank"> 
 	  <img width="250"  src=https://raw.githubusercontent.com/aserg-ufmg/JSCity/gh-pages/cities/angular.png></a></td>	
 	</tr>
 	
