@@ -5,7 +5,7 @@ JSCity is an implementation of the [Code City](http://www.inf.usi.ch/phd/wettel/
 * Folders are _districts_ and files are _sub-districts_
 * Functions are _buildings_; inner functions are represented as buildings on the top of their nested function/building. 
 
-The Number Of Lines of Source (LOC) represents the height of the buildings/functions; the Number Of Variables (NOV) in a function correlates to the building's base size. Blue buildings denote named functions; green buildings are anonymous functions.
+The Number Of Lines of Source (LOC) represents the height of the buildings; the Number Of Variables (NOV) in a function correlates to the building's base size. Blue buildings are named functions; green buildings are anonymous functions.
 
 ### Source Code ###
 
