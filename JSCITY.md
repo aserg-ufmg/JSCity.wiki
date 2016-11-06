@@ -238,4 +238,4 @@ See and navigate by a list of cities for popular JavaScript software.
 
 ### About ###
 
-JSCity is an outcome of research conducted in the [Applied Software Engineering Research Group](http://aserg.labsoft.dcc.ufmg.br/), from Federal University of Minas Gerais, Brazil
+JSCity is an outcome of research conducted in the [Applied Software Engineering Research Group](http://aserg.labsoft.dcc.ufmg.br/), at Federal University of Minas Gerais, Brazil
