@@ -1,1 +1,1 @@
-This page moved to: [here](https://github.com/aserg-ufmg/JSCity/wiki/JSCity:-Code-City-for-(and-by)-JavaScript)
+This page moved to: [here](https://github.com/ASERG-UFMG/JSCity/wiki/JSCITY)
