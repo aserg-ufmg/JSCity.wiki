@@ -10,6 +10,10 @@ JSCity represents a JavaScript program as a _city_, as follows:
 
 The Number Of Lines of Source (LOC) represents the height of the buildings/functions; the Number Of Variables (NOV) in a function correlates to the building's base size. Blue buildings denote named functions; green buildings are anonymous functions.
 
+### Source Code ###
+
+JSCity code is [here](https://github.com/aserg-ufmg/JSCity) (including instructions for generating cities for your own system).
+
 ### Examples  ###
 
 See and navigate by a list of cities for popular JavaScript software.
