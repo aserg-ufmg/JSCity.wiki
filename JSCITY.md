@@ -9,7 +9,7 @@ The Number Of Lines of Source (LOC) represents the height of the buildings/funct
 
 ### Source Code ###
 
-JSCity source code is pubicly available [here](https://github.com/aserg-ufmg/JSCity) (including instructions for generating cities for your own system).
+JSCity source code is publicly available [here](https://github.com/aserg-ufmg/JSCity) (including instructions for generating cities for your own system).
 
 ### Examples  ###
 
