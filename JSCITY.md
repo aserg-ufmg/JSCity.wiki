@@ -232,7 +232,7 @@ See and navigate by a list of cities for 60 popular JavaScript software (just cl
 		<img width="250"  src=https://raw.githubusercontent.com/aserg-ufmg/JSCity/gh-pages/cities/velocity.png></a></td>	
 		<td width="25%" align="center">zepto [new]<br><a href=http://aserg-ufmg.github.io/JSCity/?id=61 target="_blank">
 		<img width="250"  src=https://raw.githubusercontent.com/aserg-ufmg/JSCity/gh-pages/cities/zepto.png></a></td>	
-    </tr>
+ </tr>
 
 </table>
 
