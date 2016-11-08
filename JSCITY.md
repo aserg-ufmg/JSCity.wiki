@@ -11,6 +11,10 @@ The Number of Lines of Source Code (LOC) represents the height of the buildings;
 
 JSCity source code is publicly available [here](https://github.com/aserg-ufmg/JSCity) (including instructions for generating cities for your own system).
 
+### About ###
+
+JSCity is an outcome of research conducted in the [Applied Software Engineering Research Group](http://aserg.labsoft.dcc.ufmg.br/), at Federal University of Minas Gerais, Brazil.
+
 ### Examples  ###
 
 See and navigate by a list of cities for 60 popular JavaScript software (just click in the images to start the visualization).
@@ -235,7 +239,3 @@ See and navigate by a list of cities for 60 popular JavaScript software (just cl
  </tr>
 
 </table>
-
-### About ###
-
-JSCity is an outcome of research conducted in the [Applied Software Engineering Research Group](http://aserg.labsoft.dcc.ufmg.br/), at Federal University of Minas Gerais, Brazil
