@@ -184,8 +184,8 @@ See and navigate by a list of cities for 60 popular JavaScript software (just cl
 	<tr valign="top">
 		<td width="25%" align="center">semanticui<br><a href=http://aserg-ufmg.github.io/JSCity/?id=52 target="_blank">
 		<img width="250"  src=https://raw.githubusercontent.com/aserg-ufmg/JSCity/gh-pages/cities/semanticui.png></a></td>	
-		<td width="25%" align="center">paper<br><a href=http://aserg-ufmg.github.io/JSCity/?id=63 target="_blank">
-		<img width="250"  src=https://raw.githubusercontent.com/aserg-ufmg/JSCity/gh-pages/cities/paper.png></a></td>	
+		<td width="25%" align="center">paperJs<br><a href=http://aserg-ufmg.github.io/JSCity/?id=63 target="_blank">
+		<img width="250"  src=https://raw.githubusercontent.com/aserg-ufmg/JSCity/gh-pages/cities/paperjs.png></a></td>	
 	</tr>
 	
 	<tr valign="top">
@@ -196,7 +196,7 @@ See and navigate by a list of cities for 60 popular JavaScript software (just cl
 	</tr>
 	
 	<tr valign="top">
-		<td width="25%" align="center">phase<br><a href=http://aserg-ufmg.github.io/JSCity/?id=43 target="_blank"><img width="250"  src=https://raw.githubusercontent.com/aserg-ufmg/JSCity/gh-pages/cities/phase.png></a></td>	
+		<td width="25%" align="center">phaser<br><a href=http://aserg-ufmg.github.io/JSCity/?id=43 target="_blank"><img width="250"  src=https://raw.githubusercontent.com/aserg-ufmg/JSCity/gh-pages/cities/phase.png></a></td>	
 		<td width="25%" align="center">quintus [new]<br><a href=http://aserg-ufmg.github.io/JSCity/?id=46 target="_blank"><img width="250"  src=https://raw.githubusercontent.com/aserg-ufmg/JSCity/gh-pages/cities/quintus.png></a></td>	
 	</tr>
 	
