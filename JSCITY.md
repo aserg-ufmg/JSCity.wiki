@@ -99,7 +99,7 @@ See and navigate by a list of cities for 60 popular JavaScript software (just cl
 	<tr valign="top">
 	   <td width="25%" align="center">crafty [new]<br><a href=http://aserg-ufmg.github.io/JSCity/?id=11 target="_blank">
 	   <img width="250"  src=https://raw.githubusercontent.com/aserg-ufmg/JSCity/gh-pages/cities/crafty.png></a></td>
-       <td width="25%" align="center">chart<br><a href=http://aserg-ufmg.github.io/JSCity/?id=9 target="_blank">
+       <td width="25%" align="center">chartJs<br><a href=http://aserg-ufmg.github.io/JSCity/?id=9 target="_blank">
        <img width="250"  src=https://raw.githubusercontent.com/aserg-ufmg/JSCity/gh-pages/cities/chart.png></a></td>	
 	</tr>		
 			
