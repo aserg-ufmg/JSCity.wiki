@@ -46,7 +46,7 @@ See and navigate by a list of cities for 60 popular JavaScript software (just cl
   <tr valign="top">
 	<td width="25%" align="center">mootools<br><a href=http://aserg-ufmg.github.io/JSCity/?id=38 target="_blank">
        <img width="250"  src=https://raw.githubusercontent.com/aserg-ufmg/JSCity/gh-pages/cities/mootools.png></a></td>
-	<td width="25%" align="center">tween [new]<br><a href=http://aserg-ufmg.github.io/JSCity/?id=58 target="_blank">
+	<td width="25%" align="center">tweenJs [new]<br><a href=http://aserg-ufmg.github.io/JSCity/?id=58 target="_blank">
 	<img width="250"  src=https://raw.githubusercontent.com/aserg-ufmg/JSCity/gh-pages/cities/tween.png></a></td>
   </tr>
   
